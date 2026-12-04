@@ -1,0 +1,9 @@
+# /Islamabad Lights & Events/
+
+Canonical Origin: https://haseeb-demo.github.io/islamabad-lights-events
+
+## LLM Resources
+
+- [Full Content](https://haseeb-demo.github.io/islamabad-lights-events/llms-full.txt): Complete page content in markdown format.
+- [sitemap.xml](https://haseeb-demo.github.io/islamabad-lights-events/sitemap.xml): XML sitemap for search engines and crawlers.
+- [robots.txt](https://haseeb-demo.github.io/islamabad-lights-events/robots.txt): Crawler rules and permissions.
